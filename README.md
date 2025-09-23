@@ -49,8 +49,8 @@ Bem-vindo ao meu GitHub! Sou um desenvolvedor apaixonado por tecnologia, automa√
 
 [![Pessoal](https://img.shields.io/badge/Pessoal-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/josemarbrito.dev)
 [![Profissional](https://img.shields.io/badge/Profissional-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/britoscode)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josemarbritodev)
-[![Site](https://img.shields.io/badge/site-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://britoscode.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josemarbrito)
+[![Site](https://img.shields.io/badge/site-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://josemarbritodev.github.io)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511966092994)
 [![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josemar.brito.dev@gmail.com)
 
